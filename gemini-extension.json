@@ -1,0 +1,12 @@
+{
+  "name": "netkac",
+  "version": "1.0.0",
+  "description": "Türkiye maaş, kıdem/ihbar tazminatı, kredi, KDV, kira artışı, gelir vergisi ve mevduat hesaplamaları – NetKaç (netkac.com) güncel resmî oranlarıyla.",
+  "mcpServers": {
+    "netkac": {
+      "httpUrl": "https://netkac.com/mcp",
+      "timeout": 20000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
