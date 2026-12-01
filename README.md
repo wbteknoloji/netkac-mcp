@@ -1,5 +1,8 @@
 # NetKaç MCP sunucusu ve ücretsiz hesaplama API'si
 
+[![NetKaç MCP server on Glama](https://glama.ai/mcp/servers/wbteknoloji/netkac-mcp/badge)](https://glama.ai/mcp/servers/wbteknoloji/netkac-mcp)
+
+
 **Türkiye'ye özgü maaş, tazminat, vergi ve finans hesaplamaları; yapay zekâ asistanları ve geliştiriciler için ücretsiz, anahtarsız.**
 
 [netkac.com](https://netkac.com) üzerindeki hesaplayıcıların motoru herkese açık bir **MCP sunucusu** ve **REST API** olarak sunulur. Yasal oranlar (asgari ücret, SGK tavanı, gelir vergisi dilimleri, kıdem tavanı, KKDF/BSMV, stopaj, kira artış üst sınırı) tek bir merkezden yönetilir ve resmî duyurularla güncellenir. Enflasyon ve kira artış oranı her gün TCMB EVDS verisinden otomatik çekilir.
